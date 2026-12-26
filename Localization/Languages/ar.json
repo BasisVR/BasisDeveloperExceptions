@@ -21,6 +21,46 @@
     {
       "key": "notification.exception.copyHint",
       "value": "استخدم نسخ التفاصيل لنسخ تتبع المكدس الكامل."
+    },
+    {
+      "key": "notification.exception.reportPrompt",
+      "value": "هل تريد إرسال هذا الخطأ إلى مشرفي الخادم لإصلاحه؟ تتم إزالة عنوان IP واسم الجهاز ومجلد المستخدم أولاً."
+    },
+    {
+      "key": "notification.exception.send",
+      "value": "إرسال"
+    },
+    {
+      "key": "notification.exception.dontSend",
+      "value": "عدم الإرسال"
+    },
+    {
+      "key": "notification.exception.alwaysSend",
+      "value": "الإرسال دائمًا"
+    },
+    {
+      "key": "settings.developer.errorReports.title",
+      "value": "تقارير الأخطاء"
+    },
+    {
+      "key": "settings.developer.errorReports",
+      "value": "تقارير الأخطاء"
+    },
+    {
+      "key": "settings.developer.errorReports.tooltip",
+      "value": "هل تُرسل الأخطاء التي تواجهها إلى الخادم المتصل به عندما يجمعها ذلك الخادم."
+    },
+    {
+      "key": "settings.developer.errorReports.ask",
+      "value": "السؤال في كل مرة"
+    },
+    {
+      "key": "settings.developer.errorReports.always",
+      "value": "الإرسال دائمًا"
+    },
+    {
+      "key": "settings.developer.errorReports.never",
+      "value": "عدم الإرسال أبدًا"
     }
   ]
 }

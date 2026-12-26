@@ -21,6 +21,46 @@
     {
       "key": "notification.exception.copyHint",
       "value": "使用「复制详情」复制完整的堆栈跟踪。"
+    },
+    {
+      "key": "notification.exception.reportPrompt",
+      "value": "要把此错误发送给服务器管理员以便修复吗？发送前会移除你的 IP、计算机名和用户文件夹。"
+    },
+    {
+      "key": "notification.exception.send",
+      "value": "发送"
+    },
+    {
+      "key": "notification.exception.dontSend",
+      "value": "不发送"
+    },
+    {
+      "key": "notification.exception.alwaysSend",
+      "value": "始终发送"
+    },
+    {
+      "key": "settings.developer.errorReports.title",
+      "value": "错误报告"
+    },
+    {
+      "key": "settings.developer.errorReports",
+      "value": "错误报告"
+    },
+    {
+      "key": "settings.developer.errorReports.tooltip",
+      "value": "当所连接的服务器收集错误时，是否把你遇到的错误发送给它。"
+    },
+    {
+      "key": "settings.developer.errorReports.ask",
+      "value": "每次询问"
+    },
+    {
+      "key": "settings.developer.errorReports.always",
+      "value": "始终发送"
+    },
+    {
+      "key": "settings.developer.errorReports.never",
+      "value": "从不发送"
     }
   ]
 }

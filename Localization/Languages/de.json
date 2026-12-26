@@ -21,6 +21,46 @@
     {
       "key": "notification.exception.copyHint",
       "value": "Verwende „Details kopieren“, um den vollständigen Stack-Trace zu kopieren."
+    },
+    {
+      "key": "notification.exception.reportPrompt",
+      "value": "Diesen Fehler an die Server-Admins senden, damit er behoben werden kann? IP, Gerätename und Benutzerordner werden vorher entfernt."
+    },
+    {
+      "key": "notification.exception.send",
+      "value": "Senden"
+    },
+    {
+      "key": "notification.exception.dontSend",
+      "value": "Nicht senden"
+    },
+    {
+      "key": "notification.exception.alwaysSend",
+      "value": "Immer senden"
+    },
+    {
+      "key": "settings.developer.errorReports.title",
+      "value": "Fehlerberichte"
+    },
+    {
+      "key": "settings.developer.errorReports",
+      "value": "Fehlerberichte"
+    },
+    {
+      "key": "settings.developer.errorReports.tooltip",
+      "value": "Ob deine Fehler an den verbundenen Server gesendet werden, wenn dieser sie sammelt."
+    },
+    {
+      "key": "settings.developer.errorReports.ask",
+      "value": "Jedes Mal fragen"
+    },
+    {
+      "key": "settings.developer.errorReports.always",
+      "value": "Immer senden"
+    },
+    {
+      "key": "settings.developer.errorReports.never",
+      "value": "Nie senden"
     }
   ]
 }

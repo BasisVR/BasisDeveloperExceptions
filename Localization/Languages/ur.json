@@ -21,6 +21,46 @@
     {
       "key": "notification.exception.copyHint",
       "value": "مکمل stack trace کاپی کرنے کے لیے تفصیلات کاپی کریں استعمال کریں۔"
+    },
+    {
+      "key": "notification.exception.reportPrompt",
+      "value": "کیا یہ خرابی درست کروانے کے لیے سرور ایڈمنز کو بھیجیں؟ آپ کا IP، مشین کا نام اور یوزر فولڈر پہلے ہٹا دیے جاتے ہیں۔"
+    },
+    {
+      "key": "notification.exception.send",
+      "value": "بھیجیں"
+    },
+    {
+      "key": "notification.exception.dontSend",
+      "value": "نہ بھیجیں"
+    },
+    {
+      "key": "notification.exception.alwaysSend",
+      "value": "ہمیشہ بھیجیں"
+    },
+    {
+      "key": "settings.developer.errorReports.title",
+      "value": "خرابی کی رپورٹس"
+    },
+    {
+      "key": "settings.developer.errorReports",
+      "value": "خرابی کی رپورٹس"
+    },
+    {
+      "key": "settings.developer.errorReports.tooltip",
+      "value": "جڑا ہوا سرور خرابیاں جمع کرے تو آپ کی خرابیاں اسے بھیجی جائیں یا نہیں۔"
+    },
+    {
+      "key": "settings.developer.errorReports.ask",
+      "value": "ہر بار پوچھیں"
+    },
+    {
+      "key": "settings.developer.errorReports.always",
+      "value": "ہمیشہ بھیجیں"
+    },
+    {
+      "key": "settings.developer.errorReports.never",
+      "value": "کبھی نہ بھیجیں"
     }
   ]
 }

@@ -21,6 +21,46 @@
     {
       "key": "notification.exception.copyHint",
       "value": "Use Copy Details to copy the full stack trace."
+    },
+    {
+      "key": "notification.exception.reportPrompt",
+      "value": "Send this error to the server's admins so it can be fixed? Your IP, machine name and user folder are removed first."
+    },
+    {
+      "key": "notification.exception.send",
+      "value": "Send"
+    },
+    {
+      "key": "notification.exception.dontSend",
+      "value": "Don't Send"
+    },
+    {
+      "key": "notification.exception.alwaysSend",
+      "value": "Always Send"
+    },
+    {
+      "key": "settings.developer.errorReports.title",
+      "value": "Error Reports"
+    },
+    {
+      "key": "settings.developer.errorReports",
+      "value": "Error Reports"
+    },
+    {
+      "key": "settings.developer.errorReports.tooltip",
+      "value": "Whether errors you hit are sent to the server you're connected to, when that server collects them."
+    },
+    {
+      "key": "settings.developer.errorReports.ask",
+      "value": "Ask Each Time"
+    },
+    {
+      "key": "settings.developer.errorReports.always",
+      "value": "Always Send"
+    },
+    {
+      "key": "settings.developer.errorReports.never",
+      "value": "Never Send"
     }
   ]
 }

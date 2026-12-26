@@ -169,6 +169,7 @@ public static partial class BasisCrashReportStore
     public static void TryReplay()
     {
         if (_replayed) return;
+        if (!Basis.BasisUI.BasisErrorReportConsent.IsAlways) return;
         if (!BasisNetworkModeration.CrashReportingEnabled) return;
         if (BasisNetworkConnection.LocalPlayerPeer == null) return;
 

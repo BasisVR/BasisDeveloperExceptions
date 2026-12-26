@@ -21,6 +21,46 @@
     {
       "key": "notification.exception.copyHint",
       "value": "पूरा स्टैक ट्रेस कॉपी करने के लिए विवरण कॉपी करें का उपयोग करें।"
+    },
+    {
+      "key": "notification.exception.reportPrompt",
+      "value": "इस त्रुटि को ठीक करवाने के लिए सर्वर एडमिन को भेजें? आपका IP, मशीन का नाम और यूज़र फ़ोल्डर पहले हटा दिए जाते हैं।"
+    },
+    {
+      "key": "notification.exception.send",
+      "value": "भेजें"
+    },
+    {
+      "key": "notification.exception.dontSend",
+      "value": "न भेजें"
+    },
+    {
+      "key": "notification.exception.alwaysSend",
+      "value": "हमेशा भेजें"
+    },
+    {
+      "key": "settings.developer.errorReports.title",
+      "value": "त्रुटि रिपोर्ट"
+    },
+    {
+      "key": "settings.developer.errorReports",
+      "value": "त्रुटि रिपोर्ट"
+    },
+    {
+      "key": "settings.developer.errorReports.tooltip",
+      "value": "जुड़ा हुआ सर्वर त्रुटियाँ इकट्ठा करे तो आपकी त्रुटियाँ उसे भेजी जाएँ या नहीं।"
+    },
+    {
+      "key": "settings.developer.errorReports.ask",
+      "value": "हर बार पूछें"
+    },
+    {
+      "key": "settings.developer.errorReports.always",
+      "value": "हमेशा भेजें"
+    },
+    {
+      "key": "settings.developer.errorReports.never",
+      "value": "कभी न भेजें"
     }
   ]
 }

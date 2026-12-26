@@ -21,6 +21,46 @@
     {
       "key": "notification.exception.copyHint",
       "value": "「詳細をコピー」で完全なスタックトレースをコピーできます。"
+    },
+    {
+      "key": "notification.exception.reportPrompt",
+      "value": "このエラーを修正のためサーバー管理者に送信しますか？IP、マシン名、ユーザーフォルダーは事前に削除されます。"
+    },
+    {
+      "key": "notification.exception.send",
+      "value": "送信"
+    },
+    {
+      "key": "notification.exception.dontSend",
+      "value": "送信しない"
+    },
+    {
+      "key": "notification.exception.alwaysSend",
+      "value": "常に送信"
+    },
+    {
+      "key": "settings.developer.errorReports.title",
+      "value": "エラーレポート"
+    },
+    {
+      "key": "settings.developer.errorReports",
+      "value": "エラーレポート"
+    },
+    {
+      "key": "settings.developer.errorReports.tooltip",
+      "value": "接続中のサーバーがエラーを収集している場合に、発生したエラーを送信するかどうか。"
+    },
+    {
+      "key": "settings.developer.errorReports.ask",
+      "value": "毎回確認"
+    },
+    {
+      "key": "settings.developer.errorReports.always",
+      "value": "常に送信"
+    },
+    {
+      "key": "settings.developer.errorReports.never",
+      "value": "送信しない"
     }
   ]
 }

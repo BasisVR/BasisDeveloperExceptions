@@ -21,6 +21,46 @@
     {
       "key": "notification.exception.copyHint",
       "value": "Utilisez Copier les détails pour copier la trace de pile complète."
+    },
+    {
+      "key": "notification.exception.reportPrompt",
+      "value": "Envoyer cette erreur aux administrateurs du serveur pour qu'elle soit corrigée ? Votre IP, le nom de la machine et votre dossier utilisateur sont retirés avant."
+    },
+    {
+      "key": "notification.exception.send",
+      "value": "Envoyer"
+    },
+    {
+      "key": "notification.exception.dontSend",
+      "value": "Ne pas envoyer"
+    },
+    {
+      "key": "notification.exception.alwaysSend",
+      "value": "Toujours envoyer"
+    },
+    {
+      "key": "settings.developer.errorReports.title",
+      "value": "Rapports d'erreurs"
+    },
+    {
+      "key": "settings.developer.errorReports",
+      "value": "Rapports d'erreurs"
+    },
+    {
+      "key": "settings.developer.errorReports.tooltip",
+      "value": "Indique si vos erreurs sont envoyées au serveur connecté lorsqu'il les collecte."
+    },
+    {
+      "key": "settings.developer.errorReports.ask",
+      "value": "Demander à chaque fois"
+    },
+    {
+      "key": "settings.developer.errorReports.always",
+      "value": "Toujours envoyer"
+    },
+    {
+      "key": "settings.developer.errorReports.never",
+      "value": "Ne jamais envoyer"
     }
   ]
 }

@@ -21,6 +21,46 @@
     {
       "key": "notification.exception.copyHint",
       "value": "Используйте «Копировать детали», чтобы скопировать полную трассировку стека."
+    },
+    {
+      "key": "notification.exception.reportPrompt",
+      "value": "Отправить эту ошибку администраторам сервера для исправления? IP, имя компьютера и папка пользователя удаляются заранее."
+    },
+    {
+      "key": "notification.exception.send",
+      "value": "Отправить"
+    },
+    {
+      "key": "notification.exception.dontSend",
+      "value": "Не отправлять"
+    },
+    {
+      "key": "notification.exception.alwaysSend",
+      "value": "Всегда отправлять"
+    },
+    {
+      "key": "settings.developer.errorReports.title",
+      "value": "Отчёты об ошибках"
+    },
+    {
+      "key": "settings.developer.errorReports",
+      "value": "Отчёты об ошибках"
+    },
+    {
+      "key": "settings.developer.errorReports.tooltip",
+      "value": "Отправлять ли ваши ошибки на подключённый сервер, если он их собирает."
+    },
+    {
+      "key": "settings.developer.errorReports.ask",
+      "value": "Спрашивать каждый раз"
+    },
+    {
+      "key": "settings.developer.errorReports.always",
+      "value": "Всегда отправлять"
+    },
+    {
+      "key": "settings.developer.errorReports.never",
+      "value": "Никогда не отправлять"
     }
   ]
 }

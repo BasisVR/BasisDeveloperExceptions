@@ -21,6 +21,46 @@
     {
       "key": "notification.exception.copyHint",
       "value": "Usa Copia dettagli per copiare l'intero stack trace."
+    },
+    {
+      "key": "notification.exception.reportPrompt",
+      "value": "Inviare questo errore agli amministratori del server per correggerlo? IP, nome del computer e cartella utente vengono rimossi prima."
+    },
+    {
+      "key": "notification.exception.send",
+      "value": "Invia"
+    },
+    {
+      "key": "notification.exception.dontSend",
+      "value": "Non inviare"
+    },
+    {
+      "key": "notification.exception.alwaysSend",
+      "value": "Invia sempre"
+    },
+    {
+      "key": "settings.developer.errorReports.title",
+      "value": "Segnalazioni errori"
+    },
+    {
+      "key": "settings.developer.errorReports",
+      "value": "Segnalazioni errori"
+    },
+    {
+      "key": "settings.developer.errorReports.tooltip",
+      "value": "Se gli errori che incontri vengono inviati al server connesso quando li raccoglie."
+    },
+    {
+      "key": "settings.developer.errorReports.ask",
+      "value": "Chiedi ogni volta"
+    },
+    {
+      "key": "settings.developer.errorReports.always",
+      "value": "Invia sempre"
+    },
+    {
+      "key": "settings.developer.errorReports.never",
+      "value": "Non inviare mai"
     }
   ]
 }
