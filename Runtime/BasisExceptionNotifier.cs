@@ -62,15 +62,23 @@ namespace Basis.BasisUI
                 // Persist locally first (always, even when disconnected or reporting is off) so a
                 // hard crash that kills the app before the live send is still re-sent next launch.
                 BasisCrashReportStore.Persist(severity, system, message, stackTrace);
-                BasisErrorReportSender.Report(severity, system, message, stackTrace);
-                BasisDeviceManagement.EnqueueOnMainThread(() => Present(type, system, message, stackTrace));
+                int reportId = 0;
+                if (BasisErrorReportConsent.IsAlways)
+                {
+                    BasisErrorReportSender.Report(severity, system, message, stackTrace);
+                }
+                else if (BasisErrorReportConsent.IsAsk && BasisNetworkModeration.CrashReportingEnabled)
+                {
+                    reportId = BasisErrorReportConsent.Hold(severity, system, message, stackTrace);
+                }
+                BasisDeviceManagement.EnqueueOnMainThread(() => Present(type, system, message, stackTrace, reportId));
             }
             catch
             {
             }
         }
 
-        private static void Present(LogType type, string system, string message, string stackTrace)
+        private static void Present(LogType type, string system, string message, string stackTrace, int reportId)
         {
             if (_presenting) return;
             _presenting = true;
@@ -83,7 +91,19 @@ namespace Basis.BasisUI
                 string plain = Truncate(message, 400);
                 string details = $"[{label}]\n{message}\n\n{stackTrace}";
 
-                if (BasisMainMenu.Instance)
+                if (BasisErrorReportConsent.IsHeld(reportId) && BasisMainMenu.Instance)
+                {
+                    BasisMenuDialoguePanel open = BasisMainMenu.Instance.Dialogue;
+                    if (open && !open.IsReleased)
+                    {
+                        AddPending(type, system, message, stackTrace, reportId, title, plain);
+                    }
+                    else
+                    {
+                        PresentReportPrompt(type, title, plain, label, message, stackTrace, details, reportId);
+                    }
+                }
+                else if (BasisMainMenu.Instance)
                 {
                     BasisMenuDialoguePanel before = BasisMainMenu.Instance.Dialogue;
 
@@ -109,12 +129,7 @@ namespace Basis.BasisUI
                 }
                 else
                 {
-                    BasisNotificationCenter.AddPending(
-                        title,
-                        plain,
-                        AddressableAssets.Sprites.Information,
-                        reopen: () => Present(type, system, message, stackTrace),
-                        category: BasisNotificationCategory.Developer);
+                    AddPending(type, system, message, stackTrace, reportId, title, plain);
                 }
             }
             catch
@@ -123,6 +138,43 @@ namespace Basis.BasisUI
             finally
             {
                 _presenting = false;
+            }
+        }
+
+        private static void AddPending(LogType type, string system, string message, string stackTrace, int reportId, string title, string plain)
+        {
+            BasisNotificationCenter.AddPending(
+                title,
+                plain,
+                AddressableAssets.Sprites.Information,
+                reopen: () => Present(type, system, message, stackTrace, reportId),
+                category: BasisNotificationCategory.Developer);
+        }
+
+        private static void PresentReportPrompt(LogType type, string title, string plain, string label, string message, string stackTrace, string details, int reportId)
+        {
+            BasisMenuDialoguePanel panel = BasisMenuDialoguePanel.CreateNew(
+                title,
+                plain + "\n\n" + BasisLocalization.Get("notification.exception.reportPrompt"),
+                BasisLocalization.Get("notification.exception.send"),
+                BasisLocalization.Get("notification.exception.dontSend"),
+                accepted => BasisErrorReportConsent.Answer(reportId, accepted, false),
+                divertible: true,
+                category: BasisNotificationCategory.Developer);
+            if (panel == null)
+            {
+                return;
+            }
+            BasisMainMenu.Instance.Dialogue = panel;
+            panel.EnableAlternate(BasisLocalization.Get("notification.exception.alwaysSend"), () => BasisErrorReportConsent.Answer(reportId, true, true));
+            PanelButton copy = panel.AddOption(BasisLocalization.Get("notification.exception.copy"), () => GUIUtility.systemCopyBuffer = details, false);
+            if (copy != null)
+            {
+                copy.rectTransform.SetAsLastSibling();
+            }
+            if (panel.Descriptor)
+            {
+                panel.Descriptor.SetRichDescription(BuildRich(type, label, message, stackTrace) + "\n\n" + Wrap(BasisLocalization.Get("notification.exception.reportPrompt")));
             }
         }
 

@@ -21,6 +21,46 @@
     {
       "key": "notification.exception.copyHint",
       "value": "使用「複製詳細資訊」以複製完整的堆疊追蹤。"
+    },
+    {
+      "key": "notification.exception.reportPrompt",
+      "value": "要把此錯誤傳送給伺服器管理員以便修正嗎？傳送前會移除你的 IP、電腦名稱和使用者資料夾。"
+    },
+    {
+      "key": "notification.exception.send",
+      "value": "傳送"
+    },
+    {
+      "key": "notification.exception.dontSend",
+      "value": "不傳送"
+    },
+    {
+      "key": "notification.exception.alwaysSend",
+      "value": "一律傳送"
+    },
+    {
+      "key": "settings.developer.errorReports.title",
+      "value": "錯誤報告"
+    },
+    {
+      "key": "settings.developer.errorReports",
+      "value": "錯誤報告"
+    },
+    {
+      "key": "settings.developer.errorReports.tooltip",
+      "value": "當所連線的伺服器收集錯誤時，是否把你遇到的錯誤傳送給它。"
+    },
+    {
+      "key": "settings.developer.errorReports.ask",
+      "value": "每次詢問"
+    },
+    {
+      "key": "settings.developer.errorReports.always",
+      "value": "一律傳送"
+    },
+    {
+      "key": "settings.developer.errorReports.never",
+      "value": "永不傳送"
     }
   ]
 }

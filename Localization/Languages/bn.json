@@ -21,6 +21,46 @@
     {
       "key": "notification.exception.copyHint",
       "value": "সম্পূর্ণ স্ট্যাক ট্রেস কপি করতে বিস্তারিত কপি করুন ব্যবহার করুন।"
+    },
+    {
+      "key": "notification.exception.reportPrompt",
+      "value": "এই ত্রুটিটি ঠিক করার জন্য সার্ভারের অ্যাডমিনদের কাছে পাঠাবেন? আপনার IP, মেশিনের নাম ও ইউজার ফোল্ডার আগে সরিয়ে দেওয়া হয়।"
+    },
+    {
+      "key": "notification.exception.send",
+      "value": "পাঠান"
+    },
+    {
+      "key": "notification.exception.dontSend",
+      "value": "পাঠাবেন না"
+    },
+    {
+      "key": "notification.exception.alwaysSend",
+      "value": "সবসময় পাঠান"
+    },
+    {
+      "key": "settings.developer.errorReports.title",
+      "value": "ত্রুটি রিপোর্ট"
+    },
+    {
+      "key": "settings.developer.errorReports",
+      "value": "ত্রুটি রিপোর্ট"
+    },
+    {
+      "key": "settings.developer.errorReports.tooltip",
+      "value": "সংযুক্ত সার্ভার ত্রুটি সংগ্রহ করলে আপনার ত্রুটিগুলো সেখানে পাঠানো হবে কিনা।"
+    },
+    {
+      "key": "settings.developer.errorReports.ask",
+      "value": "প্রতিবার জিজ্ঞাসা করুন"
+    },
+    {
+      "key": "settings.developer.errorReports.always",
+      "value": "সবসময় পাঠান"
+    },
+    {
+      "key": "settings.developer.errorReports.never",
+      "value": "কখনো পাঠাবেন না"
     }
   ]
 }

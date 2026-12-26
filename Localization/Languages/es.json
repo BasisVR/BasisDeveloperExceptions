@@ -21,6 +21,46 @@
     {
       "key": "notification.exception.copyHint",
       "value": "Usa Copiar detalles para copiar la traza de pila completa."
+    },
+    {
+      "key": "notification.exception.reportPrompt",
+      "value": "¿Enviar este error a los administradores del servidor para que lo corrijan? Antes se eliminan tu IP, el nombre del equipo y tu carpeta de usuario."
+    },
+    {
+      "key": "notification.exception.send",
+      "value": "Enviar"
+    },
+    {
+      "key": "notification.exception.dontSend",
+      "value": "No enviar"
+    },
+    {
+      "key": "notification.exception.alwaysSend",
+      "value": "Enviar siempre"
+    },
+    {
+      "key": "settings.developer.errorReports.title",
+      "value": "Informes de errores"
+    },
+    {
+      "key": "settings.developer.errorReports",
+      "value": "Informes de errores"
+    },
+    {
+      "key": "settings.developer.errorReports.tooltip",
+      "value": "Si los errores que tengas se envían al servidor conectado cuando este los recopila."
+    },
+    {
+      "key": "settings.developer.errorReports.ask",
+      "value": "Preguntar cada vez"
+    },
+    {
+      "key": "settings.developer.errorReports.always",
+      "value": "Enviar siempre"
+    },
+    {
+      "key": "settings.developer.errorReports.never",
+      "value": "No enviar nunca"
     }
   ]
 }

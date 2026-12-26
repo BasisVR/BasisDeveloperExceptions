@@ -21,6 +21,46 @@
     {
       "key": "notification.exception.copyHint",
       "value": "Gebruik Details Kopiëren om de volledige stack trace te kopiëren."
+    },
+    {
+      "key": "notification.exception.reportPrompt",
+      "value": "Deze fout naar de serverbeheerders sturen zodat hij opgelost kan worden? Je IP, computernaam en gebruikersmap worden eerst verwijderd."
+    },
+    {
+      "key": "notification.exception.send",
+      "value": "Versturen"
+    },
+    {
+      "key": "notification.exception.dontSend",
+      "value": "Niet versturen"
+    },
+    {
+      "key": "notification.exception.alwaysSend",
+      "value": "Altijd versturen"
+    },
+    {
+      "key": "settings.developer.errorReports.title",
+      "value": "Foutrapporten"
+    },
+    {
+      "key": "settings.developer.errorReports",
+      "value": "Foutrapporten"
+    },
+    {
+      "key": "settings.developer.errorReports.tooltip",
+      "value": "Of fouten die je tegenkomt naar de verbonden server gaan wanneer die ze verzamelt."
+    },
+    {
+      "key": "settings.developer.errorReports.ask",
+      "value": "Elke keer vragen"
+    },
+    {
+      "key": "settings.developer.errorReports.always",
+      "value": "Altijd versturen"
+    },
+    {
+      "key": "settings.developer.errorReports.never",
+      "value": "Nooit versturen"
     }
   ]
 }

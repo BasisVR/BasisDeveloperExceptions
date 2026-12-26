@@ -21,6 +21,46 @@
     {
       "key": "notification.exception.copyHint",
       "value": "Use Copiar Detalhes para copiar o rastreamento de pilha completo."
+    },
+    {
+      "key": "notification.exception.reportPrompt",
+      "value": "Enviar este erro aos administradores do servidor para que seja corrigido? Seu IP, nome da máquina e pasta de usuário são removidos antes."
+    },
+    {
+      "key": "notification.exception.send",
+      "value": "Enviar"
+    },
+    {
+      "key": "notification.exception.dontSend",
+      "value": "Não enviar"
+    },
+    {
+      "key": "notification.exception.alwaysSend",
+      "value": "Sempre enviar"
+    },
+    {
+      "key": "settings.developer.errorReports.title",
+      "value": "Relatórios de erro"
+    },
+    {
+      "key": "settings.developer.errorReports",
+      "value": "Relatórios de erro"
+    },
+    {
+      "key": "settings.developer.errorReports.tooltip",
+      "value": "Se os erros que você encontrar são enviados ao servidor conectado quando ele os coleta."
+    },
+    {
+      "key": "settings.developer.errorReports.ask",
+      "value": "Perguntar sempre"
+    },
+    {
+      "key": "settings.developer.errorReports.always",
+      "value": "Sempre enviar"
+    },
+    {
+      "key": "settings.developer.errorReports.never",
+      "value": "Nunca enviar"
     }
   ]
 }
