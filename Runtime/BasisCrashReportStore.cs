@@ -191,7 +191,7 @@ public static partial class BasisCrashReportStore
         }
         _replayed = true;
 
-        BasisUILoadingBar.ProgressReportTransient(ReplayIndicatorKey, ReplayIndicatorPercent, ReplayIndicatorLabel, ReplayIndicatorSeconds);
+        BasisUILoadingBar.ProgressReportUnknown(ReplayIndicatorKey, ReplayIndicatorPercent, ReplayIndicatorLabel, ReplayIndicatorSeconds);
         foreach (Entry e in toSend)
         {
             BasisErrorReportSender.SendPrevious(e.System, e.Message, e.Stack);

@@ -72,7 +72,7 @@ public static class BasisErrorReportSender
             // Briefly surface that a report left the device (see UploadIndicator* notes above).
             if (showUploadIndicator)
             {
-                BasisUILoadingBar.ProgressReportTransient(UploadIndicatorKey, UploadIndicatorPercent, UploadIndicatorLabel, UploadIndicatorSeconds);
+                BasisUILoadingBar.ProgressReportUnknown(UploadIndicatorKey, UploadIndicatorPercent, UploadIndicatorLabel, UploadIndicatorSeconds);
             }
 
             // A successful live send means we're connected and reporting is enabled, so this

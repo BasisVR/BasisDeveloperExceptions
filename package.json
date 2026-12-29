@@ -1,6 +1,6 @@
 {
     "name": "com.basis.developer.exceptions",
-    "version": "0.0.2",
+    "version": "0.0.3",
     "displayName": "Basis Developer - Exception Reporting",
     "description": "Captures exceptions/errors, stores crash reports across sessions and replays them on reconnect, and uploads them to the server. Split out of the framework.",
     "vpmDependencies": {
